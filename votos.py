@@ -58,6 +58,7 @@ def main():
     # Los votos en blanco no forman parte del cálculo de esta práctica.
     total = sum(votos.values())
     print(f"\nTotal de votos de los partidos: {total}")
+    print(f"Total de votos registrados: {total + blancos}")
     print("\n--- PORCENTAJES ---")
     for partido, cantidad in votos.items():
         porcentaje = cantidad * 100 / total if total > 0 else 0
